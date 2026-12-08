@@ -1,0 +1,9 @@
+/skillforge
+/skillforge.exe
+*.exe
+*.log
+6.c
+data/*.csv
+
+data/generated-teams.jsonl
+data/generated-teams.importing

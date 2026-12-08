@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f6">
+  <title>SkillForge — Team Intelligence</title>
+  <link rel="stylesheet" href="/styles.css?v=dashboard-water-ripple-20261201">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="dashboard"><span class="brand-mark">S</span><span>SkillForge</span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon" data-icon="grid"></span><span>Dashboard</span></button>
+        <button class="nav-item" data-page="students"><span class="nav-icon" data-icon="users"></span><span>Students</span><span class="nav-count" id="navStudentCount">—</span></button>
+        <button class="nav-item" data-page="analytics"><span class="nav-icon" data-icon="chart"></span><span>Skill analytics</span></button>
+        <div class="nav-divider"></div>
+        <button class="nav-item" data-page="generate"><span class="nav-icon" data-icon="spark"></span><span>Generate teams</span></button>
+        <button class="nav-item" data-page="generated"><span class="nav-icon" data-icon="layers"></span><span>Generated teams</span></button>
+        <button class="nav-item" data-page="comparison"><span class="nav-icon" data-icon="compare"></span><span>Team comparison</span></button>
+        <button class="nav-item" data-page="reports"><span class="nav-icon" data-icon="file"></span><span>Reports</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-page="settings"><span class="nav-icon" data-icon="settings"></span><span>Settings</span></button>
+        <div class="sidebar-user"><span class="user-avatar">SF</span><span><b>SkillForge</b><small>Project workspace</small></span><span class="user-menu">···</span></div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation"><span data-icon="menu"></span></button>
+        <div class="breadcrumbs"><span>Workspace</span><span class="crumb-slash">/</span><b id="pageTitle">Dashboard</b></div>
+        <div class="top-actions">
+          <label class="global-search"><span data-icon="search"></span><input id="globalSearch" type="search" placeholder="Search students…" aria-label="Search students"><kbd>↵</kbd></label>
+          <span class="backend-status"><i class="status-dot"></i><span id="apiState">Connecting</span></span>
+          <button class="icon-button" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode"><span data-icon="moon"></span></button>
+        </div>
+      </header>
+      <main class="content" id="pageContent" tabindex="-1"></main>
+      <footer class="app-footer"><span>SkillForge</span><span>Powered by C data structures · Local workspace</span></footer>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog class="modal" id="modal"><div id="modalContent"></div></dialog>
+  <script src="/app.js?v=dashboard-water-ripple-20261201" defer></script>
+</body>
+</html>
